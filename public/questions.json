@@ -1,0 +1,319 @@
+{
+  "Geography": [
+    {
+      "catname_en":"Geography",
+      "catname_ar":"جغرافيا"
+    },
+    {
+      "question_en": "What is the capital of France?",
+      "question_ar": "ما هي عاصمة فرنسا؟",
+      "options_en": ["Berlin", "Madrid", "Paris", "Rome"],
+      "options_ar": ["برلين", "مدريد", "باريس", "روما"],
+      "correct": { "en": "Paris", "ar": "باريس" }
+    },
+    {
+      "question_en": "Which river is the longest in the world?",
+      "question_ar": "ما هو أطول نهر في العالم؟",
+      "options_en": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+      "options_ar": ["الأمازون", "النيل", "يانغتسي", "ميسيسيبي"],
+      "correct": { "en": "Nile", "ar": "النيل" }
+    },
+    {
+      "question_en": "Which desert is the largest in the world?",
+      "question_ar": "ما هي أكبر صحراء في العالم؟",
+      "options_en": ["Sahara", "Arabian", "Gobi", "Antarctic"],
+      "options_ar": ["الصحراء الكبرى", "العربية", "غوبي", "القطب الجنوبي"],
+      "correct": { "en": "Antarctic", "ar": "القطب الجنوبي" }
+    },
+    {
+      "question_en": "Which country is both a continent and a country?",
+      "question_ar": "أي دولة هي قارة ودولة في نفس الوقت؟",
+      "options_en": ["USA", "Russia", "Australia", "China"],
+      "options_ar": ["الولايات المتحدة", "روسيا", "أستراليا", "الصين"],
+      "correct": { "en": "Australia", "ar": "أستراليا" }
+    }
+  ],
+  "Science": [
+    {
+      "catname_en":"Science",
+      "catname_ar":"علوم"
+    },
+    {
+      "question_en": "Which planet is known as the Red Planet?",
+      "question_ar": "أي كوكب يعرف بالكوكب الأحمر؟",
+      "options_en": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "options_ar": ["الزهرة", "المريخ", "المشتري", "زحل"],
+      "correct": { "en": "Mars", "ar": "المريخ" }
+    },
+    {
+      "question_en": "What is the chemical symbol for water?",
+      "question_ar": "ما هو الرمز الكيميائي للماء؟",
+      "options_en": ["O2", "CO2", "H2O", "NaCl"],
+      "options_ar": ["O2", "CO2", "H2O", "NaCl"],
+      "correct": { "en": "H2O", "ar": "H2O" }
+    },
+    {
+      "question_en": "What is the hardest natural substance on Earth?",
+      "question_ar": "ما هي أصلب مادة طبيعية على الأرض؟",
+      "options_en": ["Gold", "Iron", "Diamond", "Platinum"],
+      "options_ar": ["الذهب", "الحديد", "الألماس", "البلاتين"],
+      "correct": { "en": "Diamond", "ar": "الألماس" }
+    },
+    {
+      "question_en": "What is the speed of light approximately?",
+      "question_ar": "ما هي سرعة الضوء تقريباً؟",
+      "options_en": ["300,000 km/s", "150,000 km/s", "400,000 km/s", "1,000,000 km/s"],
+      "options_ar": ["٣٠٠,٠٠٠ كم/ث", "١٥٠,٠٠٠ كم/ث", "٤٠٠,٠٠٠ كم/ث", "١,٠٠٠,٠٠٠ كم/ث"],
+      "correct": { "en": "300,000 km/s", "ar": "٣٠٠,٠٠٠ كم/ث" }
+    }
+  ],
+  "History": [
+    {
+      "catname_en":"History",
+      "catname_ar":"تاريخ"
+    },
+    {
+      "question_en": "Who was the first president of the United States?",
+      "question_ar": "من كان أول رئيس للولايات المتحدة؟",
+      "options_en": ["Thomas Jefferson", "Abraham Lincoln", "George Washington", "John Adams"],
+      "options_ar": ["توماس جيفرسون", "أبراهام لنكولن", "جورج واشنطن", "جون آدامز"],
+      "correct": { "en": "George Washington", "ar": "جورج واشنطن" }
+    },
+    {
+      "question_en": "In which year did World War II end?",
+      "question_ar": "في أي عام انتهت الحرب العالمية الثانية؟",
+      "options_en": ["1944", "1945", "1946", "1947"],
+      "options_ar": ["١٩٤٤", "١٩٤٥", "١٩٤٦", "١٩٤٧"],
+      "correct": { "en": "1945", "ar": "١٩٤٥" }
+    },
+    {
+      "question_en": "Who was the first man to walk on the moon?",
+      "question_ar": "من هو أول إنسان مشى على سطح القمر؟",
+      "options_en": ["Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "Michael Collins"],
+      "options_ar": ["باز ألدرين", "يوري غاغارين", "نيل أرمسترونغ", "مايكل كولينز"],
+      "correct": { "en": "Neil Armstrong", "ar": "نيل أرمسترونغ" }
+    },
+    {
+      "question_en": "Who painted the Mona Lisa?",
+      "question_ar": "من رسم الموناليزا؟",
+      "options_en": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Michelangelo"],
+      "options_ar": ["فينسنت فان غوغ", "بابلو بيكاسو", "ليوناردو دا فينشي", "مايكل أنجلو"],
+      "correct": { "en": "Leonardo da Vinci", "ar": "ليوناردو دا فينشي" }
+    }
+  ],
+  "Literature": [
+    {
+      "catname_en":"Literature",
+      "catname_ar":"ادب"
+    },
+    {
+      "question_en": "Who wrote 'Romeo and Juliet'?",
+      "question_ar": "من كتب 'روميو وجولييت'؟",
+      "options_en": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Jane Austen"],
+      "options_ar": ["تشارلز ديكنز", "وليام شكسبير", "مارك توين", "جاين أوستن"],
+      "correct": { "en": "William Shakespeare", "ar": "وليام شكسبير" }
+    },
+    {
+      "question_en": "Who is the author of '1984'?",
+      "question_ar": "من هو مؤلف رواية '1984'؟",
+      "options_en": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "J.R.R. Tolkien"],
+      "options_ar": ["ألدوس هكسلي", "جورج أورويل", "راي برادبري", "ج. ر. ر. تولكين"],
+      "correct": { "en": "George Orwell", "ar": "جورج أورويل" }
+    },
+    {
+      "question_en": "Which Shakespeare play features the character Hamlet?",
+      "question_ar": "أي مسرحية لشكسبير تظهر فيها شخصية هاملت؟",
+      "options_en": ["Macbeth", "Othello", "Hamlet", "King Lear"],
+      "options_ar": ["مكبث", "عطيل", "هاملت", "الملك لير"],
+      "correct": { "en": "Hamlet", "ar": "هاملت" }
+    }
+  ],
+  "Mathematics": [
+    {
+      "catname_en":"Mathematics",
+      "catname_ar":"رياضيات"
+    },
+    {
+      "question_en": "What is 15 + 6?",
+      "question_ar": "ما هو ناتج 15 + 6؟",
+      "options_en": ["19", "20", "21", "22"],
+      "options_ar": ["١٩", "٢٠", "٢١", "٢٢"],
+      "correct": { "en": "21", "ar": "٢١" }
+    }
+  ],
+  "Sports": [
+    {
+      "catname_en":"Sports",
+      "catname_ar":"رياضه"
+    },
+    {
+      "question_en": "In which sport would you perform a 'slam dunk'?",
+      "question_ar": "في أي رياضة تقوم بحركة 'سلام دانك'؟",
+      "options_en": ["Soccer", "Basketball", "Tennis", "Baseball"],
+      "options_ar": ["كرة القدم", "كرة السلة", "التنس", "البيسبول"],
+      "correct": { "en": "Basketball", "ar": "كرة السلة" }
+    },
+    {
+      "question_en": "How many players are on a soccer team on the field?",
+      "question_ar": "كم عدد اللاعبين في فريق كرة القدم على أرض الملعب؟",
+      "options_en": ["9", "10", "11", "12"],
+      "options_ar": ["٩", "١٠", "١١", "١٢"],
+      "correct": { "en": "11", "ar": "١١" }
+    },
+    {
+      "question_en": "In which city were the 2016 Summer Olympics held?",
+      "question_ar": "في أي مدينة أقيمت الألعاب الأولمبية الصيفية 2016؟",
+      "options_en": ["London", "Rio de Janeiro", "Beijing", "Tokyo"],
+      "options_ar": ["لندن", "ريو دي جانيرو", "بكين", "طوكيو"],
+      "correct": { "en": "Rio de Janeiro", "ar": "ريو دي جانيرو" }
+    }
+  ],
+  "Movies": [
+    {
+      "catname_en":"Movies",
+      "catname_ar":"افلام"
+    },
+    {
+      "question_en": "Which movie features the character 'Forrest Gump'?",
+      "question_ar": "أي فيلم يظهر فيه شخصية 'فورست غامب'؟",
+      "options_en": ["The Green Mile", "Cast Away", "Forrest Gump", "Apollo 13"],
+      "options_ar": ["الميل الأخضر", "منبوذ", "فورست غامب", "أبولو 13"],
+      "correct": { "en": "Forrest Gump", "ar": "فورست غامب" }
+    },
+    {
+      "question_en": "Which film won the Oscar for Best Picture in 2020?",
+      "question_ar": "أي فيلم فاز بجائزة الأوسكار لأفضل فيلم في 2020؟",
+      "options_en": ["1917", "Joker", "Parasite", "Once Upon a Time in Hollywood"],
+      "options_ar": ["1917", "جوكر", "طفيلي", "حدث ذات مرة في هوليوود"],
+      "correct": { "en": "Parasite", "ar": "طفيلي" }
+    },
+    {
+      "question_en": "Who directed 'Jurassic Park'?",
+      "question_ar": "من أخرج فيلم 'الحديقة الجوراسية'؟",
+      "options_en": ["James Cameron", "Steven Spielberg", "George Lucas", "Martin Scorsese"],
+      "options_ar": ["جيمس كاميرون", "ستيفن سبيلبرغ", "جورج لوكاس", "مارتن سكورسيزي"],
+      "correct": { "en": "Steven Spielberg", "ar": "ستيفن سبيلبرغ" }
+    }
+  ],
+  "Music": [
+    {
+      "catname_en":"Music",
+      "catname_ar":"موسيقي"
+    },
+    {
+      "question_en": "Which band sang 'Bohemian Rhapsody'?",
+      "question_ar": "أي فرقة غنت 'بوهيميان رابسودي'؟",
+      "options_en": ["The Beatles", "Led Zeppelin", "Queen", "Pink Floyd"],
+      "options_ar": ["البيتلز", "ليد زيبيلين", "كوين", "بينك فلويد"],
+      "correct": { "en": "Queen", "ar": "كوين" }
+    },
+    {
+      "question_en": "Which instrument has 88 keys?",
+      "question_ar": "أي آلة موسيقية تحتوي على ٨٨ مفتاحاً؟",
+      "options_en": ["Guitar", "Violin", "Piano", "Flute"],
+      "options_ar": ["غيتار", "كمان", "بيانو", "ناي"],
+      "correct": { "en": "Piano", "ar": "بيانو" }
+    },
+    {
+      "question_en": "Who is known as the 'King of Pop'?",
+      "question_ar": "من يعرف بـ 'ملك البوب'؟",
+      "options_en": ["Elvis Presley", "Michael Jackson", "Prince", "Madonna"],
+      "options_ar": ["إلفيس بريسلي", "مايكل جاكسون", "برينس", "مادونا"],
+      "correct": { "en": "Michael Jackson", "ar": "مايكل جاكسون" }
+    }
+  ],
+  "Technology": [
+    {
+      "catname_en":"Technology",
+      "catname_ar":"تيكنولوجيا"
+    },
+    {
+      "question_en": "What does 'CPU' stand for?",
+      "question_ar": "ماذا تعني اختصار 'CPU'؟",
+      "options_en": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Core Processing Unit"],
+      "options_ar": ["وحدة المعالجة المركزية", "وحدة الكمبيوتر الشخصية", "أداة البرنامج المركزية", "وحدة المعالجة الأساسية"],
+      "correct": { "en": "Central Processing Unit", "ar": "وحدة المعالجة المركزية" }
+    },
+    {
+      "question_en": "What does 'HTTP' stand for?",
+      "question_ar": "ماذا تعني اختصار 'HTTP'؟",
+      "options_en": ["HyperText Transfer Protocol", "High Transfer Text Protocol", "Hyper Transfer Text Process", "HighTech Text Protocol"],
+      "options_ar": ["بروتوكول نقل النص الفائق", "بروتوكول النص عالي النقل", "معالجة النص الفائق النقل", "بروتوكول النص التقني العالي"],
+      "correct": { "en": "HyperText Transfer Protocol", "ar": "بروتوكول نقل النص الفائق" }
+    },
+    {
+      "question_en": "What year was the first iPhone released?",
+      "question_ar": "في أي عام صدر أول آيفون؟",
+      "options_en": ["2005", "2006", "2007", "2008"],
+      "options_ar": ["٢٠٠٥", "٢٠٠٦", "٢٠٠٧", "٢٠٠٨"],
+      "correct": { "en": "2007", "ar": "٢٠٠٧" }
+    }
+  ],
+  "Animals": [
+    {
+      "catname_en":"Animals",
+      "catname_ar":"حيوانات"
+    },
+    {
+      "question_en": "What is the largest mammal?",
+      "question_ar": "ما هو أكبر حيوان ثديي؟",
+      "options_en": ["Elephant", "Blue Whale", "Giraffe", "Great White Shark"],
+      "options_ar": ["الفيل", "الحوت الأزرق", "الزرافة", "القرش الأبيض الكبير"],
+      "correct": { "en": "Blue Whale", "ar": "الحوت الأزرق" }
+    },
+    {
+      "question_en": "How many hearts does an octopus have?",
+      "question_ar": "كم عدد القلوب لدى الأخطبوط؟",
+      "options_en": ["1", "2", "3", "4"],
+      "options_ar": ["١", "٢", "٣", "٤"],
+      "correct": { "en": "3", "ar": "٣" }
+    }
+  ],
+  "General Knowledge": [
+    {
+      "catname_en":"General Knowledge",
+      "catname_ar":"معلومات عامه"
+    },
+    {
+      "question_en": "How many continents are there?",
+      "question_ar": "كم عدد القارات؟",
+      "options_en": ["5", "6", "7", "8"],
+      "options_ar": ["٥", "٦", "٧", "٨"],
+      "correct": { "en": "7", "ar": "٧" }
+    },
+    {
+      "question_en": "What is the smallest prime number?",
+      "question_ar": "ما هو أصغر عدد أولي؟",
+      "options_en": ["0", "1", "2", "3"],
+      "options_ar": ["٠", "١", "٢", "٣"],
+      "correct": { "en": "2", "ar": "٢" }
+    },
+    {
+      "question_en": "How many sides does a hexagon have?",
+      "question_ar": "كم عدد أضلاع الشكل السداسي؟",
+      "options_en": ["5", "6", "7", "8"],
+      "options_ar": ["٥", "٦", "٧", "٨"],
+      "correct": { "en": "6", "ar": "٦" }
+    }
+  ],
+  "Food": [
+    {
+      "catname_en":"Food",
+      "catname_ar":"طعام"
+    },
+    {
+      "question_en": "Which of these is a type of pasta?",
+      "question_ar": "أي من هذه أنواع المعكرونة؟",
+      "options_en": ["Sushi", "Tortilla", "Spaghetti", "Curry"],
+      "options_ar": ["سوشي", "تورتيلا", "سباغيتي", "كاري"],
+      "correct": { "en": "Spaghetti", "ar": "سباغيتي" }
+    },
+    {
+      "question_en": "Which fruit is known for keeping doctors away?",
+      "question_ar": "أي فاكهة تشتهر بإبعاد الأطباء؟",
+      "options_en": ["Banana", "Apple", "Orange", "Grape"],
+      "options_ar": ["موز", "تفاح", "برتقال", "عنب"],
+      "correct": { "en": "Apple", "ar": "تفاح" }
+    }
+  ]
+}
