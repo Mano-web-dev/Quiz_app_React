@@ -15,10 +15,10 @@ const HomePage = () => {
         Get Started
       </button>
       <div className="flex gap-4">
-        <button className="flex-1 py-3 bg-gray-700 hover:bg-gray-600 rounded-xl font-bold transition-all text-sm">
+        <button className="flex-1 py-3 bg-gray-700 hover:bg-gray-600 rounded-xl font-bold transition-all text-sm" onClick={() => navigate('/addQ')} >
           <i className="fa-solid fa-plus mr-1"></i> Add Question
         </button>
-        <button className="flex-1 py-3 bg-gray-700 hover:bg-gray-600 rounded-xl font-bold transition-all text-sm">
+        <button className="flex-1 py-3 bg-gray-700 hover:bg-gray-600 rounded-xl font-bold transition-all text-sm" onClick={() => navigate('/manageQ')} >
           <i className="fa-solid fa-list-check mr-1"></i> Manage
         </button>
       </div>

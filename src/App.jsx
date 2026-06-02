@@ -1,128 +1,100 @@
 import { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import HomePage from './components/HomePage';
-import QuizLang from './components/QuizLang';
-import QuizCategory from './components/QuizCategory';
+import AddQ from './components/AddQ';
+import ManagQ from './components/ManagQ';
 import QuizCard from './components/QuizCard';
 import QuizResult from './components/QuizResult';
-import AlertCard from './components/AlertCard';
+import QuizCategory from './components/QuizCategory';
+import QuizLang from './components/QuizLang';
 
-export default function App() {
+const App = () => {
   const [language, setLanguage] = useState(localStorage.getItem('lang') || 'en');
+  const [allQuestions, setAllQuestions] = useState({}); // Store full JSON here
+  const [customQuestions, setCustomQuestions] = useState(() => {
+    const saved = localStorage.getItem('customQuestions');
+    return saved ? JSON.parse(saved) : [];
+  });
+  const [allCategories, setAllCategories] = useState([]);
   const [selectedCategories, setSelectedCategories] = useState([]);
-  const [score, setScore] = useState(0);
-  const [currentQuestionIdx, setCurrentQuestionIdx] = useState(0);
-  const [questions, setQuestions] = useState([]); 
-  const [filteredQuestions, setFilteredQuestions] = useState([]);
-  const [alert, setAlert] = useState({ open: false, title: '', message: '' });
 
+  useEffect(() => {
+    localStorage.setItem('customQuestions', JSON.stringify(customQuestions));
+    localStorage.setItem('lang', language);
+  }, [customQuestions, language]);
+
+  // Eager Load: Load everything immediately on app start
   useEffect(() => {
     fetch('/questions.json')
       .then(res => res.json())
-      .then(data => setQuestions(data))
-      // eslint-disable-next-line no-unused-vars
-      .catch(err => setAlert({ open: true, title: 'Error', message: 'Failed to load questions' }));
-  }, []);
+      .then(data => {
+        setAllQuestions(data);
+        const cats = Object.keys(data);
+        if (customQuestions.length > 0 && !cats.includes('Custom')) {
+          cats.push('Custom');
+        }
+        setAllCategories(cats);
+      })
+      .catch(err => console.error("Failed to load questions:", err));
+  }, [customQuestions]);
 
-  const handleCategorySelect = (cat) => {
-    setSelectedCategories(prev => {
-      if (!prev.includes(cat) && prev.length >= 5) {
-        setAlert({ 
-          open: true, 
-          title: language === 'ar' ? 'تنبيه' : 'Attention', 
-          message: language === 'ar' ? 'يمكنك اختيار 5 أقسام كحد أقصى' : 'You can select a maximum of 5 categories' 
-        });
-        return prev;
-      }
-      return prev.includes(cat) ? prev.filter(c => c !== cat) : [...prev, cat];
-    });
+  const addCustomQuestion = (newQ) => {
+    setCustomQuestions(prev => [...prev, newQ]);
   };
 
-  const prepareQuiz = () => {
-    if (selectedCategories.length < 3) {
-      setAlert({ 
-        open: true, 
-        title: language === 'ar' ? 'تنبيه' : 'Attention', 
-        message: language === 'ar' ? 'يرجى اختيار 3 أقسام على الأقل' : 'Please select at least 3 categories' 
-      });
-      return false;
-    }
-    
-    let quizPool = [];
+  const removeCustomQuestion = (id) => {
+    setCustomQuestions(prev => prev.filter(q => q.id !== id));
+  };
+
+  const toggleCategory = (cat) => {
+    setSelectedCategories(prev => 
+      prev.includes(cat) ? prev.filter(c => c !== cat) : [...prev, cat].slice(0, 5)
+    );
+  };
+
+  const handleConfirmSelection = () => {
+    return selectedCategories.length >= 3;
+  };
+
+  // Prepare the filtered questions array based on current selection
+  const getQuizQuestions = () => {
+    let combined = [];
     selectedCategories.forEach(cat => {
-      const catQuestions = questions[cat] || [];
-      const actualQuestions = catQuestions.filter(q => q.question_en);
-      quizPool = [...quizPool, ...actualQuestions];
+      if (cat === 'Custom') {
+        combined.push(...customQuestions);
+      } else if (allQuestions[cat]) {
+        combined.push(...allQuestions[cat].slice(1));
+      }
     });
-
-    setFilteredQuestions(quizPool);
-    setScore(0);
-    setCurrentQuestionIdx(0);
-    return true;
-  };
-
-  const handleAnswer = (answer) => {
-    const currentQ = filteredQuestions[currentQuestionIdx];
-    if (!currentQ) return;
-    const correct = currentQ.correct[language];
-    
-    if (answer === correct) {
-      setScore(prev => prev + 1);
-    }
-    
-    setCurrentQuestionIdx(prev => prev + 1);
-  };
-
-  const resetQuiz = () => {
-    setSelectedCategories([]);
-    setScore(0);
-    setCurrentQuestionIdx(0);
-    setFilteredQuestions([]);
+    return combined;
   };
 
   return (
     <Router>
-      <div 
-        className={`min-h-screen bg-gray-900 text-white font-sans selection:bg-blue-500/30 overflow-x-hidden ${language === 'ar' ? 'text-right' : 'text-left'}`}
-        dir={language === 'ar' ? 'rtl' : 'ltr'}
-      >
+      <div className={`min-h-screen bg-gray-900 text-white font-sans ${language === 'ar' ? 'rtl' : 'ltr'}`} dir={language === 'ar' ? 'rtl' : 'ltr'}>
         <QuizLang currentLang={language} setLang={setLanguage} />
-        <AlertCard 
-          isOpen={alert.open} 
-          title={alert.title} 
-          message={alert.message} 
-          onClose={() => setAlert({ ...alert, open: false })} 
-        />
-        
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/category" element={
-            <QuizCategory 
-              categories={Object.keys(questions)} 
-              onSelect={handleCategorySelect} 
-              selectedCategories={selectedCategories}
-              onConfirm={prepareQuiz} 
-              language={language}
-            />
-          } />
-          <Route path="/quiz" element={
-            <QuizCard 
-              questions={filteredQuestions}
-              currentIdx={currentQuestionIdx}
-              language={language}
-              onAnswer={handleAnswer}
-              onQuit={resetQuiz}
-            />
-          } />
-          <Route path="/result" element={
-            <QuizResult 
-              score={score} 
-              total={filteredQuestions.length} 
-              onRestart={resetQuiz} 
-            />
-          } />
+          <Route 
+            path="/category" 
+            element={
+              <QuizCategory 
+                categories={allCategories} 
+                onSelect={toggleCategory} 
+                selectedCategories={selectedCategories} 
+                onConfirm={handleConfirmSelection} 
+                language={language} 
+              />
+            } 
+          />
+          <Route path="/quiz" element={<QuizCard questions={getQuizQuestions()} language={language} />} /> 
+          <Route path="/result" element={<QuizResult />} />
+          <Route path="/addQ" element={<AddQ onSave={addCustomQuestion} />} />
+          <Route path="/manageQ" element={<ManagQ questions={customQuestions} onDelete={removeCustomQuestion} />} />
         </Routes>
       </div>
     </Router>
   );
-}
+};
+
+export default App;
