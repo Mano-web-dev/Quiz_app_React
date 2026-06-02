@@ -20,7 +20,7 @@ const QuizCard = ({ questions, language }) => {
       navigate('/result');
       return;
     }
-  }, [currentIdx, total, navigate]);
+  }, [currentIdx, total, navigate, score]);
 
   const handleSelect = (option) => {
     setSelectedOption(option);
@@ -43,7 +43,9 @@ const QuizCard = ({ questions, language }) => {
   useEffect(() => {
     if (total === 0) return;
     if (timeLeft === 0 && !showSResult) {
-      handleSelect(null);
+      setTimeout(() => {
+        handleSelect(null);
+      }, 0);
       return;
     }
     if (showSResult) return;

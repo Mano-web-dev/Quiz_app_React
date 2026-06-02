@@ -10,11 +10,11 @@ const QuizCategory = ({ categories, onSelect, selectedCategories, onConfirm, lan
   };
 
   const counterText = language === 'ar' 
-    ? `مختار: ${selectedCategories.length} / 5` 
-    : `Selected: ${selectedCategories.length} / 5`;
+    ? `مختار: ${selectedCategories.length}` 
+    : `Selected: ${selectedCategories.length}`;
 
   return (
-    <div className="relative animate-fade-in w-full max-w-2xl mx-auto px-4 py-8">
+    <div className="relative animate-fade-in w-full max-w-2xl mx-auto px-4 py-8 text-white">
       <div className="flex justify-between items-center mb-6 px-2">
         <h2 className="text-xl font-bold">
           {language === 'ar' ? 'اختر الأقسام' : 'Select Categories'}
@@ -44,7 +44,7 @@ const QuizCategory = ({ categories, onSelect, selectedCategories, onConfirm, lan
           onClick={handleConfirm}
           className="px-12 py-4 bg-blue-600 hover:bg-blue-700 rounded-2xl font-bold text-lg shadow-xl transition-all active:scale-95"
         >
-          {language === 'ar' ? 'تأكيد الاختيار' : 'Confirm Selection'}
+          {language === 'ar' ? 'ابدأ الامتحان' : 'Start Quiz'}
         </button>
       </div>
     </div>

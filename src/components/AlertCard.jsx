@@ -1,10 +1,10 @@
-import React from 'react';
 
-const AlertCard = ({ isOpen, title, message, onClose }) => {
+
+const AlertCard = ({ isOpen, title, message, onClose, closeText = 'Got it' }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[300] flex items-center justify-center px-4">
+    <div className="fixed inset-0 z-300 flex items-center justify-center px-4">
       <div className="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
       <div className="bg-gray-800 border border-gray-700 rounded-2xl p-6 max-w-sm w-full shadow-2xl relative z-10 animate-scale-up">
         <div className="flex items-center gap-4 mb-4">
@@ -18,7 +18,7 @@ const AlertCard = ({ isOpen, title, message, onClose }) => {
           onClick={onClose}
           className="w-full py-3 bg-gray-700 hover:bg-gray-600 rounded-xl font-bold transition-all"
         >
-          Got it
+          {closeText}
         </button>
       </div>
     </div>

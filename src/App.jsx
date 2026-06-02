@@ -52,9 +52,7 @@ const App = () => {
     );
   };
 
-  const handleConfirmSelection = () => {
-    return selectedCategories.length >= 3;
-  };
+  const handleConfirmSelection = () => true;
 
   // Prepare the filtered questions array based on current selection
   const getQuizQuestions = () => {
